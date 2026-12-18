@@ -144,4 +144,3 @@ The vote request uses `candidateid`, while the vote list returns `candidateId`. 
 
 **[Ashutosh Agrawal](https://github.com/Ashutosh1448)** — Spring Boot backend, MySQL persistence and frontend integration.
 
-**[Arpit001-cell](https://github.com/Arpit001-cell/Votezy-Application)** — Original frontend used as the basis for the Votezy interface.
